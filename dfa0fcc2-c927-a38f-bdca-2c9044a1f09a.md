@@ -3,7 +3,7 @@
 
 Gets the message of this logging event.
 
-**Namespace:**&nbsp;<a href="eb9a5cc7-d2e3-ae7a-c26c-307bcf19eeff">Plexdata.LogWriter.Internals.Events</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Abstraction (in Plexdata.LogWriter.Abstraction.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="eb9a5cc7-d2e3-ae7a-c26c-307bcf19eeff">Plexdata.LogWriter.Internals.Events</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Abstraction (in Plexdata.LogWriter.Abstraction.dll) Version: 1.0.0.1
 
 ## Syntax
 

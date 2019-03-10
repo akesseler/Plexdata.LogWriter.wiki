@@ -9,4 +9,4 @@ The Plexdata.LogWriter.Settings.Console namespace contains all supported classes
 The class to provide settings for all of the console logging writers.</td></tr></table>
 
 ## Remarks
-The console logger settings classes provide information that are essential for each of the supported <i>Plexdata Console Logging Writers</i>.
+The console logger settings classes provide information that are essential for each of the supported <i>Plexdata Console Logging Writers</i>, platform dependent as well as platform independent.

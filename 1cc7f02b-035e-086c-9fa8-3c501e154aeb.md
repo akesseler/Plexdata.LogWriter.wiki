@@ -3,7 +3,7 @@
 
 This method writes the *message* as well as the *exception* for provided *scope* into the logging target using provided logging *level*.
 
-**Namespace:**&nbsp;<a href="861c33f0-fcad-371f-04ee-a5ea89cb533b">Plexdata.LogWriter.Logging.Console.Windows</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Console.Windows (in Plexdata.LogWriter.Console.Windows.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="861c33f0-fcad-371f-04ee-a5ea89cb533b">Plexdata.LogWriter.Logging.Console.Windows</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Console.Windows (in Plexdata.LogWriter.Console.Windows.dll) Version: 1.0.0.1
 
 ## Syntax
 
