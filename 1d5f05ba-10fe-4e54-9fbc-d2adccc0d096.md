@@ -3,7 +3,7 @@
 
 This interface represents a concretization of the general logging interface.
 
-**Namespace:**&nbsp;<a href="6d0a4442-6eb5-7094-1757-b3a1f80fd8a8">Plexdata.LogWriter.Abstraction</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Console (in Plexdata.LogWriter.Console.dll) Version: 1.0.0.1
+**Namespace:**&nbsp;<a href="6d0a4442-6eb5-7094-1757-b3a1f80fd8a8">Plexdata.LogWriter.Abstraction</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Console (in Plexdata.LogWriter.Console.dll) Version: 1.0.0.3
 
 ## Syntax
 
@@ -19,7 +19,8 @@ The IConsoleLogger type exposes the following members.
 ## Properties
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="07b8eb91-0121-d775-b64b-a778a4bde1b0">IsDisabled</a></td><td>
 Determines if logging is disabled or not.
- (Inherited from <a href="427747d4-d259-d1b1-6339-b6ccb15b5c1b">ILogger</a>.)</td></tr></table>&nbsp;
+ (Inherited from <a href="427747d4-d259-d1b1-6339-b6ccb15b5c1b">ILogger</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="889e5828-654f-6c45-7f45-db7cacc97773">IsDisposed</a></td><td>
+Determines whether this instance has been disposed.</td></tr></table>&nbsp;
 <a href="#iconsolelogger-interface">Back to Top</a>
 
 ## Methods

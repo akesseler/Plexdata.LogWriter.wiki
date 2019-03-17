@@ -3,7 +3,7 @@
 
 The default constructor initializes all properties with its default values.
 
-**Namespace:**&nbsp;<a href="bd73ba31-dd1d-d5e4-b7ac-eb468f887791">Plexdata.LogWriter.Definitions.Console</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Console (in Plexdata.LogWriter.Console.dll) Version: 1.0.0.1
+**Namespace:**&nbsp;<a href="bd73ba31-dd1d-d5e4-b7ac-eb468f887791">Plexdata.LogWriter.Definitions.Console</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Console (in Plexdata.LogWriter.Console.dll) Version: 1.0.0.3
 
 ## Syntax
 
