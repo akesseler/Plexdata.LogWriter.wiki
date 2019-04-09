@@ -1,15 +1,15 @@
-# ObservableQueue(*TItem*).block Field
+# ObservableQueue(*TItem*).interlock Field
  
 
-The interlock object.
+This field holds the instance of the internal synchronization object.
 
-**Namespace:**&nbsp;<a href="985307c3-ce53-b302-cab5-497c6a599cbb">Plexdata.LogWriter.Queuing</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Abstraction (in Plexdata.LogWriter.Abstraction.dll) Version: 1.0.1.0
+**Namespace:**&nbsp;<a href="985307c3-ce53-b302-cab5-497c6a599cbb">Plexdata.LogWriter.Queuing</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Abstraction (in Plexdata.LogWriter.Abstraction.dll) Version: 1.0.1.2
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-private readonly Object block
+private readonly Object interlock
 ```
 
 
