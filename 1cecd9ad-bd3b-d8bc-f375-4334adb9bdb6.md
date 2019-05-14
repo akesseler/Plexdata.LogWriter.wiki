@@ -3,7 +3,7 @@
 
 This method safely attaches the console window.
 
-**Namespace:**&nbsp;<a href="cd68d8b4-779d-5a35-ccf0-fee73aa9e401">Plexdata.LogWriter.Facades.Windows</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Console.Windows (in Plexdata.LogWriter.Console.Windows.dll) Version: 1.0.2.3
+**Namespace:**&nbsp;<a href="cd68d8b4-779d-5a35-ccf0-fee73aa9e401">Plexdata.LogWriter.Facades.Windows</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Console.Windows (in Plexdata.LogWriter.Console.Windows.dll) Version: 1.0.2.4
 
 ## Syntax
 

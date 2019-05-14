@@ -3,7 +3,7 @@
 
 The extended class constructor.
 
-**Namespace:**&nbsp;<a href="03ae50c2-cd3f-2709-67ed-52133e3eed7c">Plexdata.LogWriter.Logging.Windows</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Console.Windows (in Plexdata.LogWriter.Console.Windows.dll) Version: 1.0.2.3
+**Namespace:**&nbsp;<a href="03ae50c2-cd3f-2709-67ed-52133e3eed7c">Plexdata.LogWriter.Logging.Windows</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Console.Windows (in Plexdata.LogWriter.Console.Windows.dll) Version: 1.0.2.4
 
 ## Syntax
 
