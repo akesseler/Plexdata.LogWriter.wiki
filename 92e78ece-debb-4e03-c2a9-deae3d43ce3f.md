@@ -3,13 +3,13 @@
 
 The list of invalid path name characters.
 
-**Namespace:**&nbsp;<a href="b5cff8b7-4fb7-7b99-b4bd-c56dea3dbfec">Plexdata.LogWriter.Internals.Extensions</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Persistent (in Plexdata.LogWriter.Persistent.dll) Version: 1.0.2.5
+**Namespace:**&nbsp;<a href="b5cff8b7-4fb7-7b99-b4bd-c56dea3dbfec">Plexdata.LogWriter.Internals.Extensions</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Persistent (in Plexdata.LogWriter.Persistent.dll) Version: 1.0.2.6
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-private static char[] InvalidPathNameCharacters
+private static readonly char[] InvalidPathNameCharacters
 ```
 
 
