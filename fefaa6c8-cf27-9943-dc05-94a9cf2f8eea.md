@@ -9,7 +9,8 @@ The Plexdata.LogWriter.Settings namespace contains all supported classes that re
 The class to provide settings for all of the console logging writers.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="addd1c54-c286-2368-249c-25abe6a93410">LoggerSettings</a></td><td>
 The abstract base class of all provided logger settings implementations.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="78beab50-0041-5622-3d57-fe5e1e612417">LoggerSettingsBuilder</a></td><td>
 The default implementation that builds the logger settings from external configuration.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")![Code example](media/CodeExample.png "Code example")</td><td><a href="3d0c20cd-fc0a-843e-a97e-351091e7cfb8">PersistentLoggerSettings</a></td><td>
-The class to provide settings for all of the persistent logging writers.</td></tr></table>
+The class to provide settings for all of the persistent logging writers.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="5ea74454-31ad-f4d0-f19d-ee9a10af3765">StreamLoggerSettings</a></td><td>
+The class to provide settings for all of the stream logging writers.</td></tr></table>
 
 ## Enumerations
 &nbsp;<table><tr><th></th><th>Enumeration</th><th>Description</th></tr><tr><td>![Private enumeration](media/privenumeration.gif "Private enumeration")</td><td><a href="8620282a-4cca-23d4-debd-e7678545686c">LoggerSettingsBuilder.FileTypes</a></td><td>
