@@ -24,7 +24,9 @@ Serves as the default hash function.
 Gets the <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">Type</a> of the current instance.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="9b0f1d37-5d4c-4aa9-ed24-4147818946da">IsEnabled</a></td><td>
 Determines if a particular logging level is enabled.
- (Inherited from <a href="3136c3cd-8f67-5ff6-3400-160bcf99a3dd">LoggerBase(TSettings)</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/57ctke0a" target="_blank">MemberwiseClone</a></td><td>
+ (Inherited from <a href="3136c3cd-8f67-5ff6-3400-160bcf99a3dd">LoggerBase(TSettings)</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="e28dc7a6-154b-12cc-ab97-277240de8a53">IsPermitted</a></td><td>
+Checks if message writing is permitted.
+ (Inherited from <a href="5481d2a0-b577-6df5-bb7a-6ae74b5c484d">CompositeLoggerBase</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/57ctke0a" target="_blank">MemberwiseClone</a></td><td>
 Creates a shallow copy of the current <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="99b1eebc-2985-a2e5-f859-985ed8940f9a">ResolveContext(TContext)()</a></td><td>
 This method resolves the logging context.

@@ -5,7 +5,8 @@ The Plexdata.LogWriter.Settings namespace contains all supported classes that re
 
 
 ## Classes
-&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="f2d5b8d2-0e59-6195-8f0a-38397068de44">ConsoleLoggerSettings</a></td><td>
+&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="3f9b8a18-8059-344b-0a59-130e9cdaefd2">CompositeLoggerSettings</a></td><td>
+The class to provide settings for all of the composite logging writers.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="f2d5b8d2-0e59-6195-8f0a-38397068de44">ConsoleLoggerSettings</a></td><td>
 The class to provide settings for all of the console logging writers.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="addd1c54-c286-2368-249c-25abe6a93410">LoggerSettings</a></td><td>
 The abstract base class of all provided logger settings implementations.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="78beab50-0041-5622-3d57-fe5e1e612417">LoggerSettingsBuilder</a></td><td>
 The default implementation that builds the logger settings from external configuration.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")![Code example](media/CodeExample.png "Code example")</td><td><a href="3d0c20cd-fc0a-843e-a97e-351091e7cfb8">PersistentLoggerSettings</a></td><td>
