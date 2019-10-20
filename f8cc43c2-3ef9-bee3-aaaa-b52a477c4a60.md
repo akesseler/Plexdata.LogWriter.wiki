@@ -13,7 +13,9 @@ Allows an object to try to free resources and perform other cleanup operations b
 Reads the width and the lines from provided configuration.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")</td><td><a href="18943af5-1cc2-c7ef-12b2-f394b008c0f6">GetColoring</a></td><td>
 Reads the list of coloring assignments from provided configuration.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/zdee4b3y" target="_blank">GetHashCode</a></td><td>
 Serves as the default hash function.
- (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/dfwy45w9" target="_blank">GetType</a></td><td>
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="05b70f6d-55c2-0a83-d824-5f300fccf8ff">GetSectionValues</a></td><td>
+Gets the values from *section* for provided *key*.
+ (Inherited from <a href="addd1c54-c286-2368-249c-25abe6a93410">LoggerSettings</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/dfwy45w9" target="_blank">GetType</a></td><td>
 Gets the <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">Type</a> of the current instance.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="e5591e47-d86b-069f-da1d-998aa49a1d44">GetValue(TType)</a></td><td>
 Gets the type-safe value of provided *value*.

@@ -3,7 +3,7 @@
 
 This method converts a label into its output representation.
 
-**Namespace:**&nbsp;<a href="e086ffbc-0a96-dd57-b91a-001de3abd67d">Plexdata.LogWriter.Internals.Formatters</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Abstraction (in Plexdata.LogWriter.Abstraction.dll) Version: 1.0.4.2
+**Namespace:**&nbsp;<a href="e086ffbc-0a96-dd57-b91a-001de3abd67d">Plexdata.LogWriter.Internals.Formatters</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Abstraction (in Plexdata.LogWriter.Abstraction.dll) Version: 1.0.5.1
 
 ## Syntax
 
