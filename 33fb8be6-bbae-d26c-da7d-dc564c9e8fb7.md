@@ -3,7 +3,7 @@
 
 The method gets the title of current console window.
 
-**Namespace:**&nbsp;<a href="39df4ab0-21ae-db74-1939-9e44c2dfd8df">Plexdata.LogWriter.Internals.Native.Windows</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Console.Windows (in Plexdata.LogWriter.Console.Windows.dll) Version: 1.0.5.2
+**Namespace:**&nbsp;<a href="39df4ab0-21ae-db74-1939-9e44c2dfd8df">Plexdata.LogWriter.Internals.Native.Windows</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Console.Windows (in Plexdata.LogWriter.Console.Windows.dll) Version: 1.0.6.1
 
 ## Syntax
 
@@ -14,7 +14,7 @@ private string GetWindowTitle()
 
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />The title of the console window or an empty string if no title is applied.
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">String</a><br />The title of the console window or an empty string if no title is applied.
 
 ## Remarks
 Determine current console window title takes place by calling the corresponding Win32 native function.

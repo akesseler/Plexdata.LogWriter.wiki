@@ -3,7 +3,7 @@
 
 This method actually does the object disposal.
 
-**Namespace:**&nbsp;<a href="eb5bef20-9ddf-e33a-8bdb-a52d1896b031">Plexdata.LogWriter.Logging</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Stream (in Plexdata.LogWriter.Stream.dll) Version: 1.0.5.2
+**Namespace:**&nbsp;<a href="eb5bef20-9ddf-e33a-8bdb-a52d1896b031">Plexdata.LogWriter.Logging</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Stream (in Plexdata.LogWriter.Stream.dll) Version: 1.0.6.1
 
 ## Syntax
 
@@ -16,7 +16,7 @@ protected virtual void Dispose(
 
 
 #### Parameters
-&nbsp;<dl><dt>disposing</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />True to dispose all managed resources and false to dispose only unmanaged resources.</dd></dl>
+&nbsp;<dl><dt>disposing</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank">System.Boolean</a><br />True to dispose all managed resources and false to dispose only unmanaged resources.</dd></dl>
 
 ## Remarks
 This method detaches from the event handler and marks this object as disposed.

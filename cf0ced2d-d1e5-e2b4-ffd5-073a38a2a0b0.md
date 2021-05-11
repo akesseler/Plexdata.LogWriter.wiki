@@ -3,7 +3,7 @@
 
 This field holds the instance of the internal synchronization object.
 
-**Namespace:**&nbsp;<a href="985307c3-ce53-b302-cab5-497c6a599cbb">Plexdata.LogWriter.Queuing</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Abstraction (in Plexdata.LogWriter.Abstraction.dll) Version: 1.0.5.2
+**Namespace:**&nbsp;<a href="985307c3-ce53-b302-cab5-497c6a599cbb">Plexdata.LogWriter.Queuing</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Abstraction (in Plexdata.LogWriter.Abstraction.dll) Version: 1.0.6.1
 
 ## Syntax
 
@@ -14,7 +14,7 @@ private readonly Object interlock
 
 
 #### Field Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank">Object</a>
 
 ## Remarks
 This field represents the object to be used to lock an access from different threads.

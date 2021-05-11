@@ -3,7 +3,7 @@
 
 Gets the context of this logging event.
 
-**Namespace:**&nbsp;<a href="eb9a5cc7-d2e3-ae7a-c26c-307bcf19eeff">Plexdata.LogWriter.Internals.Events</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Abstraction (in Plexdata.LogWriter.Abstraction.dll) Version: 1.0.5.2
+**Namespace:**&nbsp;<a href="eb9a5cc7-d2e3-ae7a-c26c-307bcf19eeff">Plexdata.LogWriter.Internals.Events</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Abstraction (in Plexdata.LogWriter.Abstraction.dll) Version: 1.0.6.1
 
 ## Syntax
 
@@ -14,7 +14,7 @@ public string Context { get; private set; }
 
 
 #### Property Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />The logging event context.
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">String</a><br />The logging event context.
 
 #### Implements
 <a href="68d1ba39-e9b0-c4c1-8cf6-429459e205a1">ILogEvent.Context</a><br />
