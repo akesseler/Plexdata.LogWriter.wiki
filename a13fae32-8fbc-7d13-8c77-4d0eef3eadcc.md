@@ -3,7 +3,7 @@
 
 This method formats provided logging event and writes the result back into provided string builder.
 
-**Namespace:**&nbsp;<a href="e086ffbc-0a96-dd57-b91a-001de3abd67d">Plexdata.LogWriter.Internals.Formatters</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Abstraction (in Plexdata.LogWriter.Abstraction.dll) Version: 1.0.6.1
+**Namespace:**&nbsp;<a href="e086ffbc-0a96-dd57-b91a-001de3abd67d">Plexdata.LogWriter.Internals.Formatters</a><br />**Assembly:**&nbsp;Plexdata.LogWriter.Abstraction (in Plexdata.LogWriter.Abstraction.dll) Version: 1.0.7.1
 
 ## Syntax
 
@@ -32,4 +32,4 @@ Intentionally, the XML formatter does not skip any of the message parts. This me
 
 
 #### Reference
-<a href="e9c1526e-f7f0-65a9-9972-b2903b00693c">XmlFormatter Class</a><br /><a href="e086ffbc-0a96-dd57-b91a-001de3abd67d">Plexdata.LogWriter.Internals.Formatters Namespace</a><br />
+<a href="e9c1526e-f7f0-65a9-9972-b2903b00693c">XmlFormatter Class</a><br /><a href="e086ffbc-0a96-dd57-b91a-001de3abd67d">Plexdata.LogWriter.Internals.Formatters Namespace</a><br /><a href="bd50b33f-4c09-6401-cc19-a0884d09d104">ILoggerSettings.ShowKey</a><br /><a href="409bee15-4423-86d3-1e7d-4ed2f13c9042">ILoggerSettings.ShowTime</a><br />

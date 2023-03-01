@@ -15,6 +15,8 @@ This field represents current logging time.
 This field represents current logging type.
  (Inherited from <a href="addd1c54-c286-2368-249c-25abe6a93410">LoggerSettings</a>.)</td></tr><tr><td>![Private field](media/privfield.gif "Private field")</td><td><a href="dd67cf2d-2268-3bac-fa00-27a82490afeb">partSplit</a></td><td>
 This field represents current part split character.
+ (Inherited from <a href="addd1c54-c286-2368-249c-25abe6a93410">LoggerSettings</a>.)</td></tr><tr><td>![Private field](media/privfield.gif "Private field")</td><td><a href="288396a9-9247-080e-b75e-984ca16092e9">showKey</a></td><td>
+This field represents current state of key visibility.
  (Inherited from <a href="addd1c54-c286-2368-249c-25abe6a93410">LoggerSettings</a>.)</td></tr><tr><td>![Private field](media/privfield.gif "Private field")</td><td><a href="31a2dce7-dd90-ae85-2bc5-02d61e57227c">showTime</a></td><td>
 This field represents current state of time stamp visibility.
  (Inherited from <a href="addd1c54-c286-2368-249c-25abe6a93410">LoggerSettings</a>.)</td></tr><tr><td>![Private field](media/privfield.gif "Private field")</td><td><a href="8c4ee6cf-8c02-df9c-cecf-c78816384714">timeFormat</a></td><td>
